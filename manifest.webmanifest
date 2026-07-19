@@ -1,0 +1,16 @@
+{
+  "name": "Little Explorer Academy",
+  "short_name": "Little Explorer",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f1edff",
+  "theme_color": "#4f46c8",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
